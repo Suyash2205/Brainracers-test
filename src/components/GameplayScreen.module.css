@@ -1,0 +1,134 @@
+.container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  padding: var(--br-spacing-lg);
+  gap: var(--br-spacing-xl);
+  position: relative;
+  background: linear-gradient(90deg, rgba(0, 168, 204, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+}
+
+.leftSection {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--br-spacing-xxl);
+  position: relative;
+}
+
+.questionSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--br-spacing-xl);
+  width: 100%;
+  max-width: 800px;
+  position: relative;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--br-spacing-lg);
+  width: 100%;
+  max-width: 600px;
+}
+
+.topRightHUD {
+  position: absolute;
+  top: var(--br-spacing-lg);
+  right: var(--br-spacing-xl);
+  z-index: 10;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--br-spacing-xl);
+}
+
+.coinPop {
+  position: absolute;
+  top: 200px;
+  font-size: var(--br-font-size-xl);
+  color: var(--br-color-yellow);
+  font-weight: bold;
+  animation: coinPop 1s ease forwards;
+  pointer-events: none;
+  z-index: 100;
+}
+
+@keyframes coinPop {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-30px) scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-60px) scale(1);
+  }
+}
+
+.bottomControls {
+  position: absolute;
+  bottom: var(--br-spacing-lg);
+  left: var(--br-spacing-lg);
+  right: var(--br-spacing-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--br-spacing-md);
+}
+
+.exitButton {
+  background: rgba(255, 68, 68, 0.2);
+  border: 2px solid var(--br-color-red);
+  border-radius: var(--br-radius-md);
+  padding: var(--br-spacing-sm) var(--br-spacing-lg);
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  box-shadow: 0 0 10px rgba(255, 68, 68, 0.3);
+}
+
+.exitButton:hover {
+  background: rgba(255, 68, 68, 0.3);
+  box-shadow: 0 0 20px rgba(255, 68, 68, 0.5);
+  transform: translateY(-2px);
+}
+
+.soundToggle {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--br-radius-sm);
+  color: var(--br-color-white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--br-transition-normal);
+}
+
+.soundToggle:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-xl);
+}
+

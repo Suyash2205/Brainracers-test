@@ -1,0 +1,55 @@
+/* Design tokens for BrainRacers styling */
+
+:root {
+  /* Colors */
+  --br-color-bg-dark: #0a0a0a;
+  --br-color-bg-doodle: #0f0f0f;
+  --br-color-teal: #00d4ff;
+  --br-color-teal-dark: #00a8cc;
+  --br-color-cyan: #00ffff;
+  --br-color-green: #00ff88;
+  --br-color-red: #ff4444;
+  --br-color-yellow: #ffd700;
+  --br-color-orange: #ff8800;
+  --br-color-white: #ffffff;
+  --br-color-gray-light: #e0e0e0;
+  --br-color-gray: #888888;
+  --br-color-gray-dark: #333333;
+  --br-color-brown: #8b4513;
+  
+  /* Spacing */
+  --br-spacing-xs: 4px;
+  --br-spacing-sm: 8px;
+  --br-spacing-md: 16px;
+  --br-spacing-lg: 24px;
+  --br-spacing-xl: 32px;
+  --br-spacing-xxl: 48px;
+  
+  /* Border radius */
+  --br-radius-sm: 8px;
+  --br-radius-md: 12px;
+  --br-radius-lg: 16px;
+  --br-radius-xl: 24px;
+  
+  /* Glow effects */
+  --br-glow-teal: 0 0 20px rgba(0, 212, 255, 0.5);
+  --br-glow-teal-strong: 0 0 30px rgba(0, 212, 255, 0.8);
+  --br-glow-green: 0 0 20px rgba(0, 255, 136, 0.5);
+  --br-glow-red: 0 0 20px rgba(255, 68, 68, 0.5);
+  --br-glow-yellow: 0 0 20px rgba(255, 215, 0, 0.5);
+  
+  /* Typography */
+  --br-font-size-xs: 12px;
+  --br-font-size-sm: 14px;
+  --br-font-size-md: 16px;
+  --br-font-size-lg: 20px;
+  --br-font-size-xl: 24px;
+  --br-font-size-xxl: 32px;
+  --br-font-size-xxxl: 48px;
+  
+  /* Transitions */
+  --br-transition-fast: 150ms ease;
+  --br-transition-normal: 300ms ease;
+  --br-transition-slow: 500ms ease;
+}
+

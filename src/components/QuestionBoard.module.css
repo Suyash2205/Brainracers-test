@@ -1,0 +1,72 @@
+.board {
+  background: #1a1a1a; /* Dark chalkboard color */
+  border: 8px solid #8b4513; /* Brown wooden frame */
+  border-radius: var(--br-radius-md);
+  padding: var(--br-spacing-xxl);
+  min-width: 500px;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.6),
+    inset 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  /* Chalkboard texture */
+  background-image: 
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255, 255, 255, 0.03) 2px, rgba(255, 255, 255, 0.03) 4px);
+}
+
+.targetSection {
+  margin-bottom: var(--br-spacing-lg);
+}
+
+.targetLabel {
+  font-size: var(--br-font-size-xl);
+  color: #ffd700; /* Yellow chalk color */
+  margin-bottom: var(--br-spacing-md);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.targetValue {
+  font-size: var(--br-font-size-xxxl);
+  font-weight: bold;
+  color: var(--br-color-white);
+  font-family: 'Courier New', monospace;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  margin: var(--br-spacing-md) 0;
+}
+
+.prompt {
+  font-size: var(--br-font-size-lg);
+  color: var(--br-color-white);
+  font-weight: 400;
+  line-height: 1.6;
+  margin-top: var(--br-spacing-lg);
+}
+
+/* Chalkboard decorations */
+.board::after {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  left: 20px;
+  width: 40px;
+  height: 8px;
+  background: #ffb6c1; /* Pink chalk */
+  border-radius: 4px;
+  opacity: 0.6;
+}
+
+.board::before {
+  content: '';
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  width: 30px;
+  height: 8px;
+  background: var(--br-color-white); /* White chalk */
+  border-radius: 4px;
+  opacity: 0.6;
+}
+

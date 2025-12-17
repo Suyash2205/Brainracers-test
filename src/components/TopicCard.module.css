@@ -1,0 +1,65 @@
+.card {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.15) 0%, rgba(0, 168, 204, 0.1) 100%);
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: var(--br-radius-lg);
+  padding: var(--br-spacing-lg);
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--br-spacing-md);
+  min-height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+  transform: translateY(-2px);
+}
+
+.card.selected {
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal-strong);
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.25) 0%, rgba(0, 168, 204, 0.15) 100%);
+}
+
+.iconPlaceholder {
+  width: 80px;
+  height: 80px;
+  background: rgba(0, 212, 255, 0.1);
+  border-radius: var(--br-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+}
+
+.iconInner {
+  font-size: 40px;
+  filter: grayscale(0.3);
+}
+
+.content {
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--br-spacing-xs);
+}
+
+.title {
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-lg);
+  font-weight: 600;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--br-color-gray-light);
+  font-size: var(--br-font-size-sm);
+  margin: 0;
+}
+

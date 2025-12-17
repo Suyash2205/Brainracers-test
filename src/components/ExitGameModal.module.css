@@ -1,0 +1,96 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  animation: fadeIn 0.2s ease;
+}
+
+.modal {
+  background: linear-gradient(135deg, rgba(0, 168, 204, 0.3) 0%, rgba(0, 212, 255, 0.2) 100%);
+  border: 3px solid var(--br-color-teal);
+  border-radius: var(--br-radius-xl);
+  padding: var(--br-spacing-xxl);
+  min-width: 350px;
+  max-width: 450px;
+  box-shadow: var(--br-glow-teal-strong);
+  animation: slideUp 0.3s ease;
+}
+
+.title {
+  font-size: var(--br-font-size-xxl);
+  color: var(--br-color-white);
+  text-align: center;
+  margin-bottom: var(--br-spacing-lg);
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.message {
+  font-size: var(--br-font-size-md);
+  color: var(--br-color-gray-light);
+  text-align: center;
+  margin-bottom: var(--br-spacing-xl);
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--br-spacing-md);
+}
+
+.button {
+  background: linear-gradient(135deg, var(--br-color-teal) 0%, var(--br-color-teal-dark) 100%);
+  border: 2px solid var(--br-color-teal);
+  border-radius: var(--br-radius-md);
+  padding: var(--br-spacing-md) var(--br-spacing-xl);
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-lg);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  box-shadow: var(--br-glow-teal);
+}
+
+.button:hover {
+  box-shadow: var(--br-glow-teal-strong);
+  transform: translateY(-2px);
+}
+
+.buttonCancel {
+  background: transparent;
+  border-color: var(--br-color-gray);
+  box-shadow: none;
+}
+
+.buttonCancel:hover {
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

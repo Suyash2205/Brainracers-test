@@ -1,0 +1,211 @@
+.container {
+  width: 100%;
+  height: 100%;
+  padding: var(--br-spacing-lg);
+  overflow-y: auto;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--br-spacing-lg);
+  margin-bottom: var(--br-spacing-lg);
+  flex-wrap: wrap;
+}
+
+.backButton {
+  background: transparent;
+  border: none;
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-md);
+  cursor: pointer;
+  padding: var(--br-spacing-sm);
+  transition: color var(--br-transition-fast);
+}
+
+.backButton:hover {
+  color: var(--br-color-teal);
+}
+
+.searchContainer {
+  flex: 1;
+  min-width: 200px;
+  max-width: 400px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: var(--br-spacing-md);
+  background: rgba(0, 0, 0, 0.4);
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: var(--br-radius-md);
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-md);
+  transition: all var(--br-transition-normal);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+}
+
+.searchInput::placeholder {
+  color: var(--br-color-gray);
+}
+
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--br-spacing-sm);
+}
+
+.startButton {
+  background: transparent;
+  border: 2px solid var(--br-color-teal);
+  border-radius: var(--br-radius-md);
+  padding: var(--br-spacing-md) var(--br-spacing-xl);
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-lg);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  min-width: 120px;
+}
+
+.startButton.enabled {
+  box-shadow: var(--br-glow-teal);
+}
+
+.startButton.enabled:hover {
+  box-shadow: var(--br-glow-teal-strong);
+  transform: translateY(-2px);
+}
+
+.startButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.selectActions {
+  display: flex;
+  gap: var(--br-spacing-sm);
+  align-items: center;
+  font-size: var(--br-font-size-sm);
+}
+
+.selectLink {
+  background: transparent;
+  border: none;
+  color: var(--br-color-gray-light);
+  cursor: pointer;
+  padding: var(--br-spacing-xs);
+  transition: color var(--br-transition-fast);
+}
+
+.selectLink:hover {
+  color: var(--br-color-teal);
+}
+
+.divider {
+  color: var(--br-color-gray);
+}
+
+.subjectTabs {
+  display: flex;
+  gap: var(--br-spacing-md);
+  margin-bottom: var(--br-spacing-lg);
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: var(--br-spacing-md) var(--br-spacing-xl);
+  border: 2px solid transparent;
+  border-radius: var(--br-radius-md);
+  font-size: var(--br-font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  color: var(--br-color-white);
+}
+
+.tab.active {
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+}
+
+.tab:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tab:first-child {
+  background: linear-gradient(135deg, var(--br-color-teal) 0%, var(--br-color-teal-dark) 100%);
+}
+
+.tabEnglish {
+  background: linear-gradient(135deg, var(--br-color-red) 0%, #cc0000 100%);
+}
+
+.tabAptitude {
+  background: transparent;
+  border-color: var(--br-color-white);
+}
+
+.tabMore {
+  background: linear-gradient(135deg, var(--br-color-green) 0%, #00cc66 100%);
+}
+
+.gradeSection {
+  display: flex;
+  align-items: center;
+  gap: var(--br-spacing-md);
+  margin-bottom: var(--br-spacing-xl);
+}
+
+.gradeLabel {
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-md);
+  font-weight: 600;
+}
+
+.gradeChips {
+  display: flex;
+  gap: var(--br-spacing-md);
+}
+
+.gradeChip {
+  width: 48px;
+  height: 48px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.4);
+  color: var(--br-color-white);
+  font-size: var(--br-font-size-lg);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--br-transition-normal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gradeChip:hover {
+  border-color: var(--br-color-teal);
+  box-shadow: var(--br-glow-teal);
+}
+
+.gradeChip.active {
+  border-color: var(--br-color-white);
+  background: rgba(0, 212, 255, 0.2);
+  box-shadow: var(--br-glow-teal);
+}
+
+.topicsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--br-spacing-lg);
+  padding-bottom: var(--br-spacing-xxl);
+}
+
